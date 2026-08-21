@@ -67,7 +67,7 @@ sayWorld();
 
 //Q7 メソッド
 
-let newUser = {
+user = {
   ...user,
   birthday: '2000-09-27',
   sayHello: function () {
@@ -75,8 +75,8 @@ let newUser = {
   },
 };
 
-console.log(newUser.birthday);
-newUser.sayHello();
+console.log(user.birthday);
+user.sayHello();
 
 //Q8 引数
 
